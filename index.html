@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>En Muan — Portfolio</title>
+<title>En Muan | Game Developer and 3D Character Artist</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,148 +14,211 @@
     <a class="site-name" href="index.html">En Muan</a>
     <nav>
       <ul>
-        <li><a href="#games">Games</a></li>
-        <li><a href="#3d-art">3D Art</a></li>
-        <li><a href="#audio">Audio</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="about.html">About</a></li>
+        <li><a href="images/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<section class="hero hero-slider" id="hero-slider">
-  <div class="hero-slide">
-    <div class="wrap hero-row">
-      <button class="hero-button" data-slide="1">About me &rarr;</button>
-      <h1>Game designer, 3D artist, and audio producer.</h1>
-    </div>
-  </div>
-  <div class="hero-slide">
-    <div class="wrap hero-row">
-      <button class="hero-button" data-slide="0">&larr; Back</button>
-      <div>
-        <h1>About me</h1>
-        <p>I'm a Computer Game Design student at George Mason University, working across gameplay programming in Unity, 3D character modeling and animation, and audio production.</p>
-        <a class="hero-button" href="images/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+<!-- Business-card hero: name first, title second, contact visible -->
+<section class="card-hero">
+  <div class="wrap card-hero-grid">
+    <div class="card-text">
+      <h1 class="big-name">En Muan</h1>
+      <p class="job-title">Game Developer &amp; 3D Character Artist</p>
+      <p class="pitch">I build gameplay systems in Unity, model and animate game-ready characters, and design the sound that brings them to life.</p>
+      <p class="card-email">
+        <a href="mailto:atinaen10130@gmail.com">atinaen10130@gmail.com</a>
+      </p>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="#skills">See my work</a>
+        <a class="btn" href="images/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
     </div>
+    <a class="card-image" href="projects/rex-3d-model.html">
+      <img src="images/rex-render.png" alt="Rex, a game-ready 3D character modeled and textured by En Muan">
+    </a>
   </div>
 </section>
 
-<section class="category" id="games">
+<!-- Skill overview: quick jump links -->
+<section class="skills-overview" id="skills">
   <div class="wrap">
-    <div class="category-heading">
-      <h2>Games</h2>
-      <span class="count">3 projects</span>
+    <h2 class="section-title">What I bring to a team</h2>
+    <div class="skill-links">
+      <a class="skill-link" href="#programming">
+        <span class="skill-num">01</span>
+        <strong>Gameplay Programming</strong>
+        <span>Unity, C#, game systems</span>
+      </a>
+      <a class="skill-link" href="#modeling">
+        <span class="skill-num">02</span>
+        <strong>3D Character Modeling</strong>
+        <span>3ds Max, Substance Painter</span>
+      </a>
+      <a class="skill-link" href="#animation">
+        <span class="skill-num">03</span>
+        <strong>Character Animation</strong>
+        <span>Biped rigging, Unity integration</span>
+      </a>
+      <a class="skill-link" href="#audio">
+        <span class="skill-num">04</span>
+        <strong>Sound Design &amp; Voice</strong>
+        <span>SFX, foley, voice acting</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 01 Programming -->
+<section class="skill" id="programming">
+  <div class="wrap">
+    <div class="skill-head">
+      <span class="skill-num">01</span>
+      <h2>Gameplay Programming</h2>
+      <p class="skill-claim">I write the systems that make a game playable, from core mechanics to menus and win states.</p>
+      <ul class="proof">
+        <li>Built two time-manipulation abilities that share one energy bar, and reworked physics to run on unscaled time</li>
+        <li>Integrated an AI companion, turret projectiles, a key-and-door system, and a day/night cycle into one game loop</li>
+        <li>Made menus with rebindable keybinds, scene transitions, and victory screens</li>
+      </ul>
     </div>
     <div class="grid">
-
       <a class="tile" href="projects/echo-in-time.html">
-        <img class="tile-thumb" src="images/echo-logo.png" alt="Echo in Time gameplay preview">
+        <img class="tile-thumb" src="images/echo-logo.png" alt="Echo in Time">
         <div class="tile-body">
           <h3>Echo in Time</h3>
-          <p>2D platformer with time-manipulation mechanics</p>
+          <p>Time-stop and slow-motion mechanics in a 2D platformer</p>
         </div>
       </a>
-
-      <a class="tile" href="projects/pilgrim-quest.html">
-        <img class="tile-thumb" src="images/pilgrim-logo.png" alt="Pilgrims' Quest gameplay preview">
-        <div class="tile-body">
-          <h3>Pilgrims' Quest</h3>
-          <p>2D top-down adventure game</p>
-        </div>
-      </a>
-
       <a class="tile" href="projects/synthesis-project.html">
-        <img class="tile-thumb" src="images/unity-logo.png" alt="Synthesis Project — Unity">
+        <img class="tile-thumb" src="images/unity-logo.png" alt="Synthesis Project in Unity">
         <div class="tile-body">
           <h3>Synthesis Project</h3>
-          <p>Unity system integration showcase</p>
+          <p>AI companion, turret, day/night cycle, full game loop</p>
         </div>
       </a>
-
     </div>
   </div>
 </section>
 
-<section class="category" id="3d-art">
+<!-- 02 Modeling -->
+<section class="skill" id="modeling">
   <div class="wrap">
-    <div class="category-heading">
-      <h2>3D Art</h2>
-      <span class="count">2 projects</span>
+    <div class="skill-head">
+      <span class="skill-num">02</span>
+      <h2>3D Character Modeling</h2>
+      <p class="skill-claim">I model and texture game-ready characters that hit a polygon budget.</p>
+      <ul class="proof">
+        <li>Rex: 2,498 polygons, under a strict 2,500 budget, with full PBR textures from Substance Painter</li>
+        <li>Commander Cosmo: about 1,750 polygons with a hand-painted diffuse map in Photoshop</li>
+        <li>Clean topology shown in wireframe and four-view sheets for each model</li>
+      </ul>
     </div>
     <div class="grid">
-
       <a class="tile" href="projects/rex-3d-model.html">
-        <img class="tile-thumb" src="images/rex-render.png" alt="Rex character render">
+        <img class="tile-thumb tile-cover" src="images/rex-render.png" alt="Rex character render">
         <div class="tile-body">
-          <h3>Rex — 3D Model</h3>
-          <p>Character model and animation pipeline</p>
+          <h3>Rex</h3>
+          <p>Low-poly PBR character, 3ds Max and Substance Painter</p>
         </div>
       </a>
-
       <a class="tile" href="projects/commander-cosmo.html">
-        <img class="tile-thumb" src="images/cosmo-render.jpg" alt="Commander Cosmo character render">
+        <img class="tile-thumb tile-cover" src="images/cosmo-render.jpg" alt="Commander Cosmo character render">
         <div class="tile-body">
-          <h3>Commander Cosmo — 3D Model</h3>
-          <p>Character model</p>
+          <h3>Commander Cosmo</h3>
+          <p>Hand-painted low-poly character</p>
         </div>
       </a>
-
     </div>
   </div>
 </section>
 
-<section class="category" id="audio">
+<!-- 03 Animation -->
+<section class="skill" id="animation">
   <div class="wrap">
-    <div class="category-heading">
-      <h2>Audio</h2>
-      <span class="count">2 projects</span>
+    <div class="skill-head">
+      <span class="skill-num">03</span>
+      <h2>Character Animation</h2>
+      <p class="skill-claim">I rig and animate characters, then get them working in-engine.</p>
+      <ul class="proof">
+        <li>Rigged both characters with Biped and keyframed walk, run, idle, jump, and death cycles</li>
+        <li>Exported Rex through an FBX pipeline into Unity and set up the Animator Controller</li>
+        <li>Fixed animation freeze bugs and built the death-animation toggle logic</li>
+      </ul>
     </div>
     <div class="grid">
+      <a class="tile" href="projects/rex-3d-model.html">
+        <img class="tile-thumb tile-cover" src="images/Rex-4view.png" alt="Rex four-view sheet">
+        <div class="tile-body">
+          <h3>Rex in Unity</h3>
+          <p>Biped animation, FBX export, Animator setup</p>
+        </div>
+      </a>
+      <a class="tile" href="projects/commander-cosmo.html">
+        <img class="tile-thumb tile-cover" src="images/cosmo-4view.png" alt="Commander Cosmo four-view sheet">
+        <div class="tile-body">
+          <h3>Commander Cosmo</h3>
+          <p>Walk, run, idle, jump, and death cycles</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 
+<!-- 04 Audio -->
+<section class="skill" id="audio">
+  <div class="wrap">
+    <div class="skill-head">
+      <span class="skill-num">04</span>
+      <h2>Sound Design &amp; Voice</h2>
+      <p class="skill-claim">I create the sound effects, foley, and voices that make a game feel alive.</p>
+      <ul class="proof">
+        <li>Made every sound effect for a five-person team game: ambience, enemies, footsteps, hits, spells, and UI</li>
+        <li>Recreated a full scene's music and SFX and voiced two characters myself</li>
+        <li>Built and synced layered foley for a film scene in Adobe Premiere</li>
+      </ul>
+    </div>
+    <div class="grid">
+      <a class="tile" href="projects/pilgrim-quest.html">
+        <img class="tile-thumb" src="images/pilgrim-logo.png" alt="Pilgrims' Quest">
+        <div class="tile-body">
+          <h3>Pilgrims' Quest</h3>
+          <p>All game SFX for a team of five</p>
+        </div>
+      </a>
       <a class="tile" href="projects/celeste-audio.html">
-        <img class="tile-thumb" src="images/celeste-logo.png" alt="Celeste audio remake video preview">
+        <img class="tile-thumb" src="images/celeste-logo.png" alt="Celeste audio remake">
         <div class="tile-body">
-          <h3>Celeste — Audio Remake &amp; VA</h3>
-          <p>Audio remake with voice acting</p>
+          <h3>Celeste Audio Remake</h3>
+          <p>Music, SFX, and voice acting</p>
         </div>
       </a>
-
       <a class="tile" href="projects/metropolis-audio.html">
-        <img class="tile-thumb" src="images/Foley.png" alt="Metropolis foley work video preview">
+        <img class="tile-thumb" src="images/Foley.png" alt="Metropolis foley">
         <div class="tile-body">
-          <h3>Metropolis — Audio Remake</h3>
-          <p>Audio remake</p>
+          <h3>Metropolis Foley</h3>
+          <p>Layered sound design synced to film</p>
         </div>
       </a>
-
     </div>
   </div>
 </section>
 
 <footer id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <p>The best way to reach me is through the links below.</p>
-    <div class="contact-links">
-      <a href="https://github.com/EnMuan" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:atinaen10130@gmail.com">Email</a>
-    </div>
+    <h2>Let's work together</h2>
+    <p>I'm looking for internships and roles in game development and 3D character art. Reach out any time.</p>
+    <ul class="contact-list">
+      <li><span>Email</span> <a href="mailto:atinaen10130@gmail.com">atinaen10130@gmail.com</a></li>
+      <li><span>GitHub</span> <a href="https://github.com/EnMuan" target="_blank" rel="noopener">github.com/EnMuan</a></li>
+      <li><span>Resume</span> <a href="images/resume.pdf" target="_blank" rel="noopener">Download PDF</a></li>
+    </ul>
   </div>
 </footer>
-
-<script>
-  const slider = document.getElementById('hero-slider');
-  document.querySelectorAll('[data-slide]').forEach(function (el) {
-    el.addEventListener('click', function (e) {
-      e.preventDefault();
-      slider.scrollTo({ left: slider.clientWidth * Number(el.dataset.slide), behavior: 'smooth' });
-      if (el.closest('nav')) window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  });
-</script>
 
 </body>
 </html>

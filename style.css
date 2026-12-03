@@ -370,3 +370,282 @@ footer p {
     scroll-behavior: auto;
   }
 }
+
+/* =========================================================
+   Skill-based home page (Dec 2026 revision)
+   ========================================================= */
+
+/* ---------- Business-card hero ---------- */
+
+.card-hero {
+  padding: 88px 0 72px;
+  border-bottom: 1px solid var(--border);
+}
+
+.card-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.big-name {
+  font-size: clamp(3rem, 7vw, 5rem);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.job-title {
+  margin: 14px 0 0;
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-size: clamp(1.2rem, 2.4vw, 1.6rem);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.pitch {
+  margin: 22px 0 0;
+  max-width: 44ch;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.card-email {
+  margin: 22px 0 0;
+  font-size: 1.05rem;
+}
+
+.card-email a {
+  color: var(--text);
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #16181d;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background: transparent;
+  color: var(--accent);
+}
+
+.card-image {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.card-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.card-image:hover {
+  border-color: var(--accent);
+}
+
+/* ---------- Skill overview ---------- */
+
+.skills-overview {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 28px;
+}
+
+.skill-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.skill-link {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 22px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.skill-link strong {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-size: 1.1rem;
+}
+
+.skill-link span:last-child {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.skill-link:hover,
+.skill-link:focus-visible {
+  border-color: var(--accent);
+}
+
+.skill-num {
+  color: var(--accent);
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+/* ---------- Skill sections ---------- */
+
+section.skill {
+  padding: 72px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-head {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+
+.skill-head h2 {
+  font-size: 2rem;
+  margin-top: 6px;
+}
+
+.skill-claim {
+  margin: 12px 0 0;
+  font-size: 1.1rem;
+}
+
+.proof {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.proof li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 8px;
+  color: var(--text-muted);
+}
+
+.proof li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 10px;
+  height: 2px;
+  background: var(--accent);
+}
+
+img.tile-thumb {
+  width: 100%;
+  object-fit: contain;
+}
+
+img.tile-thumb.tile-cover {
+  object-fit: cover;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.contact-list li {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  max-width: 520px;
+}
+
+.contact-list span {
+  width: 80px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.contact-list a {
+  color: var(--text);
+}
+
+.contact-list a:hover {
+  color: var(--accent);
+}
+
+/* ---------- Project page role line + Sketchfab ---------- */
+
+.role-line {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.sketchfab-embed {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.sketchfab-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 860px) {
+  .card-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .skill-links {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
