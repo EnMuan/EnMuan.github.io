@@ -486,7 +486,7 @@ footer p {
 
 .skill-links {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
 }
 
@@ -635,7 +635,7 @@ img.tile-thumb.tile-cover {
   }
 
   .skill-links {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -648,4 +648,9 @@ img.tile-thumb.tile-cover {
     flex-direction: column;
     gap: 2px;
   }
+}
+
+/* Keep a lone tile from stretching full width */
+.grid > .tile:only-child {
+  max-width: 540px;
 }
